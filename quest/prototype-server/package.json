@@ -13,7 +13,7 @@
     "@questrelay/shared": "*",
     "cors": "^2.8.5",
     "express": "^4.22.3",
-    "ws": "^8.23.0"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "@types/cors": "^2.8.17",
@@ -24,6 +24,6 @@
     "supertest": "^7.3.2",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
